@@ -1,4 +1,7 @@
 package dam_guys;
+/**
+ * 
+ */
 
 public class Funciones {
 	public static String concatenaArray(String[] array) {
@@ -64,6 +67,7 @@ public class Funciones {
 
 		case 't':
 			habilidad = "torpe";
+			break;
 		}
 
 		return nombreConcursantes[i] + " (" + añoNacimientoConcursantes[i] + "). " + mania + "Altura: "
